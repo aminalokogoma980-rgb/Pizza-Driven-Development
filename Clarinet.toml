@@ -5,15 +5,20 @@ authors = []
 telemetry = true
 cache_dir = '.\.cache'
 requirements = []
-[contracts.cheese-pull-orchestrator]
-path = 'contracts/cheese-pull-orchestrator.clar'
+[contracts.crust-boundary-detection]
+path = 'contracts/crust-boundary-detection.clar'
 clarity_version = 3
 epoch = '3.2'
 
-[contracts.pepperoni-distribution-algorithm]
-path = 'contracts/pepperoni-distribution-algorithm.clar'
+[contracts.delivery-time-predictor]
+path = 'contracts/delivery-time-predictor.clar'
 clarity_version = 3
 epoch = 'latest'
+
+[contracts.topping-feature-flags]
+path = 'contracts/topping-feature-flags.clar'
+clarity_version = 3
+epoch = '3.2'
 [repl.analysis]
 passes = ['check_checker']
 
